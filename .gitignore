@@ -1,0 +1,22 @@
+# Never commit data, board credentials or installed binaries.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/NOTICE.md
+!/install.sh
+!/start.sh
+!/check.sh
+!/configure_audio.py
+!/app/
+!/app/*.py
+!/app/*.sh
+!/app/*.cc
+!/app/index.html
+!/app/omni.css
+!/app/omni.js
+!/checksums/
+!/checksums/*.sha256
+!/checksums/SHA256SUMS
+!/tests/
+!/tests/*.py
